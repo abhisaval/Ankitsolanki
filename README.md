@@ -1,11 +1,37 @@
-<div align="center">
+# Ankit Solanki — Portfolio
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+Single-page interactive portfolio built for **Ankit Solanki** showcasing **Hospital Management Systems**, **Video Editing & Motion**, and **Website Development**.
 
-  <h1>Built with AI Studio</h2>
+## Tech Stack
+- **Framework:** React 19 + TypeScript + Vite
+- **Styling:** Tailwind CSS v4
+- **Motion & Smooth Scroll:** `motion` (Framer Motion) + `lenis`
+- **3D Interactive Hero:** `three` (WebGL particle wave with pointer parallax & `prefers-reduced-motion` support)
+- **Icons:** `lucide-react`
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+## Local Setup
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+```bash
+npm install
+npm run dev
+```
 
-</div>
+Open `http://localhost:3000`.
+
+## Running Tests & Build
+
+```bash
+# Unit tests for filtering, validation, and deep-link utilities
+npx --yes tsx --test src/utils/portfolioLogic.test.ts
+
+# Type check & production bundle
+npm run lint
+npm run build
+```
+
+## Deploying to Vercel
+
+1. Push this repository to GitHub.
+2. Import the repository in [Vercel](https://vercel.com).
+3. Keep default Vite build settings (`npm run build`, output directory `dist`).
+4. Deploy.
